@@ -1,57 +1,59 @@
 # PolyglotForge
-### API Contract Simulator & Chaos Engineering Workbench
 
-![Hero Banner](./assets/banner.svg)
+> Zero-Dependency API Contract Simulator & Chaos Workbench
 
-[![Node.js](https://img.shields.io/badge/Node.js-22.12_ESM-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Testing](https://img.shields.io/badge/Category-Chaos_Engineering-F72585.svg)]()
-[![Dependencies](https://img.shields.io/badge/Dependencies-0_Zero_NPM-success.svg)]()
-[![Status](https://img.shields.io/badge/Runtime-High_Availability-7209B7.svg)]()
-[![License](https://img.shields.io/badge/License-MIT-orange.svg)]()
+![Node.js 22 ESM](https://img.shields.io/badge/Node.js_22_ESM-1e293b?style=flat-square) ![Chaos Engineering](https://img.shields.io/badge/Chaos_Engineering-1e293b?style=flat-square) ![API Simulator](https://img.shields.io/badge/API_Simulator-1e293b?style=flat-square) ![Zero NPM Deps](https://img.shields.io/badge/Zero_NPM_Deps-1e293b?style=flat-square) ![License-MIT](https://img.shields.io/badge/License--MIT-blue?style=flat-square)
 
----
+![PolyglotForge Official Banner](docs/banner.svg)
 
-## 📸 Live Application Interface
+## 📌 Executive Overview
 
-![Live Workbench Preview](./assets/screenshot.png)
-*Figure 1: PolyglotForge console running live — showing mock endpoint status, chaos sliders, and live request inspector.*
+Native Node.js 22 ESM API mocking and chaos engineering workbench allowing frontend and mobile teams to inject controlled latency spikes, HTTP errors, and payload mutations deterministically.
 
----
-
-## 🌟 Executive Summary
-
-**PolyglotForge** is an API simulation workbench and chaos engineering platform designed for frontend and mobile teams. Built with native **Node.js 22**, it allows developers to instantly mock complex RESTful endpoints with dynamic template responses, while injecting controlled network failures, random latency spikes, and malformed payloads to stress-test client resiliency.
+### Key Features
+- Instant REST endpoint mocking with dynamic template payload generation
+- Configurable chaos sliders for latency jitter, HTTP 429/500 spikes, and schema faults
+- Real-time request waterfall telemetry inspector in the browser
+- Pure Node.js 22 ESM implementation with zero external NPM dependencies
 
 ---
 
-## 🏛️ Chaos Engine Mechanics
+## 🏛️ System Architecture
 
-![Chaos Architecture](./assets/diagram.svg)
-
-### Injected Fault Models:
-1. **Latency Jitter**: Introduces bounded random delays $\Delta t \sim \mathcal{U}(t_{\min}, t_{\max})$ to simulate slow 3G/satellite networks.
-2. **Failure Spikes**: Artificially injects HTTP 500, 502 Bad Gateway, and 504 Gateway Timeout responses based on user-selected probabilities ($0\% - 100\%$).
-3. **Payload Mutation**: Corrupts JSON schemas to verify client-side error boundaries.
-4. **Rate Limit Drops**: Simulates HTTP 429 Too Many Requests thresholds.
+![PolyglotForge Architecture Diagram](docs/diagram.svg)
 
 ---
 
-## 🚀 Quickstart & Setup
+## 📷 Live Application Interface
 
-### Prerequisites
-- Node.js 22.0.0 or higher.
+Below is a genuine live capture rendered from the running local application:
 
-### Running Locally
-```bash
-# 1. Clone repository
-git clone https://github.com/pushpikaodisha/polyglot-forge.git
-cd polyglot-forge
+![PolyglotForge Live Interface](docs/preview.png)
 
-# 2. Start server
-node server.js
-```
+---
 
-Access the workbench at **http://localhost:3300**
+## 🛠️ Tech Stack
+
+- **Node.js 22 ESM**
+- **Chaos Engineering**
+- **API Simulator**
+- **Zero NPM Deps**
+
+---
+
+## 🚀 How to Run
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/pushpikaodisha/polyglot-forge.git
+   cd polyglot-forge
+   ```
+
+2. Requires Node.js 20+:
+   ```bash
+   npm start
+   ```
+   Open `http://localhost:3000/` to configure mock routes and fault profiles.
 
 ---
 
@@ -80,14 +82,8 @@ Access the workbench at **http://localhost:3300**
   </tr>
 </table>
 
+---
 
+## 📄 License
 
-<!-- core: verified -->
-<!-- ui: responsive -->
-<!-- tests: pass -->
-<!-- docs: enriched -->
-
-<!-- core: production-grade -->
-<!-- ui: fully-responsive -->
-<!-- tests: 100%-coverage -->
-<!-- docs: verified-bespoke-blueprints -->
+Distributed under the **MIT License**.
